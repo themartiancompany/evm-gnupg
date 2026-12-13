@@ -93,22 +93,29 @@ in general all HTTP resources are inherently unstable and censorable.
 
 ### Documentation
 
-Upon installation, manual can be consulted by typing:
+## Documentation
 
-```bash
-  man \
-    evm-gnupg
-```
-
-Notes and other documentation are in the
+Documentation in HTML format is available on the
+[Github pages](
+  https://themartiancompany.github.io/evm-gnupg-docs)
+of the
 [`docs`](
-  docs)
-source tree directory and installed onto the
-`<data_dir>/doc/evmfs` directory.
+  https://github.com/themartiancompany/evm-gnupg-docs)
+submodule documentation source repository.
 
-You can consult the manual from an online mirror of this
-repository. The `rst` source files are located in the `man`
-directory.
+## Command manuals
+
+The commands manuals are available on the
+[Github pages](
+  https://themartiancompany.github.io/evm-gnupg-man)
+of the
+[`man`](
+  https://github.com/themartiancompany/evm-gnupg-man)
+submodule directory.
+
+Upon installation, manuals can be consulted
+with your preferred manual pages viewer using
+the `man` command.
 
 ## License
 
